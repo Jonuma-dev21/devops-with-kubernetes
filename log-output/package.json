@@ -1,0 +1,10 @@
+{
+  "name": "log-output",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Log output application for DevOps with Kubernetes exercise 1.1",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
